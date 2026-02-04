@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: vibrant-manish-87fa9b4dcf-srv
+  namespace: apps-dev
+spec:
+  selector:
+    app: vibrant-manish-87fa9b4dcf
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
